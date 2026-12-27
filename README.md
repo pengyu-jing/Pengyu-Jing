@@ -128,12 +128,12 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>✍️ <a href="https://github.com/pengyu-jing/Calligraphy-Writing-Robot">Calligraphy Writing Robot</a></h3>
+<h3>✍️ <a href="https://github.com/pengyu-jing/calligraphy-robot">Calligraphy Writing Robot</a></h3>
 A brush calligraphy robot: a 3R arm on a lead-screw linear stage, with an STM32F405 board and bus servos.<br><br>
 <img src="https://img.shields.io/badge/STM32-F405-03234B?style=flat-square&amp;logo=stmicroelectronics&amp;logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/CAD-SolidWorks-E2231A?style=flat-square&amp;logo=dassaultsystemes&amp;logoColor=white" alt="SolidWorks"> <img src="https://img.shields.io/badge/PCB-Altium-A5915F?style=flat-square" alt="PCB">
 </td>
 <td width="50%" valign="top">
-<h3>🎬 <a href="https://github.com/pengyu-jing/Robotics-Project-Showreel">Robotics Project Showreel</a></h3>
+<h3>🎬 <a href="https://github.com/pengyu-jing/robotics-showreel">Robotics Project Showreel</a></h3>
 Demo and competition footage of my hardware projects: Robocon 2023, a spraying drone, the calligraphy robot, a seesaw robot and an exoskeleton.<br><br>
 <img src="https://img.shields.io/badge/Videos-Git_LFS-F64935?style=flat-square&amp;logo=gitlfs&amp;logoColor=white" alt="Git LFS">
 </td>
